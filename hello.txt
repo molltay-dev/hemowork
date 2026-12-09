@@ -1,0 +1,3 @@
+Hello from hemowork!
+
+This is a sample text file.
